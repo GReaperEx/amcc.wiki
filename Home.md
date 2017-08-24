@@ -6,4 +6,4 @@ Here you will find documentation on how to customize the game without having to 
 
 * [Defining new blocks](https://github.com/GReaperEx/amcc/wiki/Blocks)
 * [Defining custom multi-blocks](https://github.com/GReaperEx/amcc/wiki/Structures)
-* Messing with biomes
+* [Messing with biomes](https://github.com/GReaperEx/amcc/wiki/Biomes)
