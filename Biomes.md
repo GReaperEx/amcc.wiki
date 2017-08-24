@@ -21,7 +21,7 @@ This is a little more complicated, so here goes. Things in parenthesis are my co
         layers { (How each chunk column will be generated)
             (At least one is mandatory, and all layers together should be enough to fill 'maxHeight')
             (Should be sorted from smallest to largest depth)
-            block_name N ('N' here is maximum depth, 0 for single-layer)
+            block_name N ('N' here is maximum depth, 0 for first layer)
             block_name2 N2
             ....
         }
