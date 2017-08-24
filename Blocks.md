@@ -22,6 +22,8 @@ The generic configuration format follows. Names must be without spaces and thing
         isTransparent boolean ('boolean' can be either 'true' or 'false')
     }
 
-'cube' is a 1x1x1 cube, of course...  
-'fake3d' is like a bush, with two quads forming an X shape. Only 'right' and 'left' sides are used. It's also hardwired to be transparent, the 'isTransparent' option is ignored.  
+'cube' is a 1x1x1 cube, of course...
+
+'fake3d' is like a bush, with two quads forming an X shape. Only 'right' and 'left' sides are used. It's also hardwired to be transparent, the 'isTransparent' option is ignored.
+
 'isTransparent' governs whether blocks behind this one should be drawn.
