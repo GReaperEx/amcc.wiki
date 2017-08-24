@@ -33,3 +33,5 @@ This is a little more complicated, so here goes. Things in parenthesis are my co
             .....
         }
     }
+
+Keep in mind that no two biomes' min/max occurrences should overlap! The drawback of this is that you have to mess with other biomes' numbers to fit yours in.
