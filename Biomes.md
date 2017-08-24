@@ -18,7 +18,7 @@ This is a little more complicated, so here goes. Things in parenthesis are my co
             frequency2 exponent2 amplitude2 offset2
             ......
         }
-        layers { (How each column of chunk will be generated)
+        layers { (How each chunk column will be generated)
             (At least one is mandatory)
             (Should be sorted from smallest to largest depth)
             block_name N ('N' here is maximum depth, 0 for single-layer)
